@@ -1,3 +1,4 @@
 Welcome to the rails-tutorial wiki!
 
-[[1章]]
+- [[1章]]
+- [[2章]]
