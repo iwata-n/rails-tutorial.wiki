@@ -1,5 +1,6 @@
-Welcome to the rails-tutorial wiki!
+http://railstutorial.jp/
 
 - [[1章]]
 - [[2章]]
 - [[3章]]
+- [[4章]]
